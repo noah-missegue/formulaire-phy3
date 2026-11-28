@@ -313,12 +313,18 @@ $\langle W_E\rangle = \overline{W_E}$ = densité d'énergie moyenne\par}
       \draw[->, blue!70!black] (0.55,0.35) -- (1.15,0.35) node[midway, above] {$\vec v, \vec c$};
      }
      $v, v_{obs}, v_{em}, V, c$ : projections sur l'axe EO}
+  \ligne{Variation de fréquence (dépassement / croisement)}
+    {$\Delta f = f_2 - f_1 = f_{\text{après}} - f_{\text{avant}}$}
+    {Hz}
+    {$f_1 = f_{\text{avant}}$ : fréquence perçue avant le passage ; $f_2 = f_{\text{après}}$ : fréquence perçue après le passage ;
+     $\Delta f < 0$ (le son devient plus grave)}
   \soustitre{Doppler avec angles (ondes mécaniques)}
   \ligne{Fréquence perçue}
-    {$f' = f\left(\dfrac{1 - \frac{v_o}{v}\cos(\theta_o)}{1 - \frac{v_s}{v}\cos(\theta_s)}\right)$}
+    {$f_o = f_s\left(\dfrac{1 - \frac{v_o}{v}\cos(\theta_o)}{1 - \frac{v_s}{v}\cos(\theta_s)}\right)$ \newline
+     $= f_s\left(\dfrac{v - v_o\cos(\theta_o)}{v - v_s\cos(\theta_s)}\right)$}
     {Hz}
-    {$f$ : fréquence émise par la source S ; $f'$ : fréquence perçue par l'observateur O ;
-     $v$ : vitesse de propagation de l'onde ; $v_s, v_o$ : vitesses de la source et de l'observateur ;
+    {$f_s$ : fréquence émise par la source S ; $f_o$ : fréquence perçue par l'observateur O ;
+     $v$ : vitesse de propagation de l'onde, dans le sens S$\to$O ($v > 0$) ; $v_s, v_o$ : vitesses de la source et de l'observateur ;
      $\theta_s, \theta_o$ : angles entre $\vec v_s$, $\vec v_o$ et l'axe S$\to$O}
   \ligneschema{
     \begin{scope}[font=\scriptsize]
@@ -341,12 +347,12 @@ $\langle W_E\rangle = \overline{W_E}$ = densité d'énergie moyenne\par}
     \node at (3.6,-0.65) {$T'$};
     \end{scope}
   }
-  \lignepleine{\textcolor{rose}{Exemples : $v = 340$ m/s (son dans l'air) ; $f = 400$ Hz ;
+  \lignepleine{\textcolor{rose}{Exemples : $v = 340$ m/s (son dans l'air) ; $f_s = 400$ Hz ;
      $v_o = 1.4$ m/s (piéton) ; $v_s = 100$ km/h $\approx 30$ m/s (ambulance)}}
-  \soustitre{Source immobile : $v_s = 0$ \quad $f' = f\left(1 - \frac{v_o}{v}\cos(\theta_o)\right)$}
+  \soustitre{Source immobile : $v_s = 0$ \quad $f_o = f_s\left(1 - \frac{v_o}{v}\cos(\theta_o)\right)$}
   \ligne{Observateur va vers la source}
     {$\theta_o = \pi$ \newline
-     $f' = f\left(1 + \dfrac{v_o}{v}\right)$}
+     $f_o = f_s\left(1 + \dfrac{v_o}{v}\right)$}
     {Hz}
     {\schema{
       \draw[->] (0.9,0) -- (0,0) node[midway, below] {$\vec v_o$};
@@ -355,17 +361,17 @@ $\langle W_E\rangle = \overline{W_E}$ = densité d'énergie moyenne\par}
      \textcolor{rose}{$= 401.65$ Hz}}
   \ligne{Observateur s'éloigne de la source}
     {$\theta_o = 0$ \newline
-     $f' = f\left(1 - \dfrac{v_o}{v}\right) = f\left(\dfrac{v - v_o}{v}\right)$}
+     $f_o = f_s\left(1 - \dfrac{v_o}{v}\right) = f_s\left(\dfrac{v - v_o}{v}\right)$}
     {Hz}
     {\schema{
       \fill (0,0) circle (0.8pt) node[left] {O};
       \draw[->] (0,0) -- (0.9,0) node[midway, below] {$\vec v_o$};
      }
      \textcolor{rose}{$= 398.35$ Hz}}
-  \soustitre{Observateur immobile : $v_o = 0$ \quad $f' = f\,\dfrac{1}{1 - \frac{v_s}{v}\cos(\theta_s)}$\rule[-1.6ex]{0pt}{4ex}}
+  \soustitre{Observateur immobile : $v_o = 0$ \quad $f_o = f_s\,\dfrac{1}{1 - \frac{v_s}{v}\cos(\theta_s)}$\rule[-1.6ex]{0pt}{4ex}}
   \ligne{Source se rapproche de l'observateur}
     {$\theta_s = 0$ \newline
-     $f' = \dfrac{f}{1 - \frac{v_s}{v}} = f\left(\dfrac{v}{v - v_s}\right)$}
+     $f_o = \dfrac{f_s}{1 - \frac{v_s}{v}} = f_s\left(\dfrac{v}{v - v_s}\right)$}
     {Hz}
     {\schema{
       \node at (0,0) {$\ast$}; \node[below] at (0,-0.05) {S};
@@ -375,7 +381,7 @@ $\langle W_E\rangle = \overline{W_E}$ = densité d'énergie moyenne\par}
      \textcolor{rose}{$= 438.7$ Hz}}
   \ligne{Source s'éloigne de l'observateur}
     {$\theta_s = \pi$ \newline
-     $f' = \dfrac{f}{1 + \frac{v_s}{v}} = f\left(\dfrac{v}{v + v_s}\right)$}
+     $f_o = \dfrac{f_s}{1 + \frac{v_s}{v}} = f_s\left(\dfrac{v}{v + v_s}\right)$}
     {Hz}
     {\schema{
       \draw[->] (0.75,0) -- (0,0) node[midway, above] {$\vec v_s$};

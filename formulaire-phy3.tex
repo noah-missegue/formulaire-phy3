@@ -99,6 +99,21 @@
   \begin{tabular}{|L{\lT}|}\hline #1 \\ \hline\end{tabular}\par\suite}
 \newcommand{\image}[2][0.95\linewidth]{%
   \par\vspace{1pt}{\centering\includegraphics[width=#1]{#2}\par}\vspace{1pt}}
+% Règle de la main droite : \maindroite{titre}{pouce}{index}{majeur}
+\definecolor{mdbleu}{RGB}{55,83,160}
+\definecolor{mdvert}{RGB}{56,112,65}
+\definecolor{mdrouge}{RGB}{174,67,48}
+\newcommand{\maindroite}[4]{%
+  \par\vspace{2pt}{\centering #1\par
+  \begin{tikzpicture}[font=\small]
+    \node[anchor=south west, inner sep=0] (img) at (0,0)
+      {\includegraphics[width=0.72\linewidth]{main-droite-vierge}};
+    \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+      \node[text=mdbleu,  anchor=east] at (0.43, 0.87) {$#2$};
+      \node[text=mdvert]               at (0.10, 0.66) {$#3$};
+      \node[text=mdrouge, anchor=east] at (0.28, 0.31) {$#4$};
+    \end{scope}
+  \end{tikzpicture}\par}\vspace{1pt}}
 \newcommand{\soustitre}[1]{%
   \par\nointerlineskip\noindent
   \begin{tabular}{|L{\lT}|}\hline\rowcolor{grisclair}\textbf{#1} \\ \hline\end{tabular}\par\collee}
