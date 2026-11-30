@@ -264,7 +264,7 @@ $\langle W_E\rangle = \overline{W_E}$ = densité d'énergie moyenne\par}
       \text{Méca : } R = \frac{\xi_{0r}}{\xi_{0i}} = \frac{\mathcal{Z}_1 - \mathcal{Z}_2}{\mathcal{Z}_1 + \mathcal{Z}_2} \\
       \text{OEM : } R = \frac{E_{0r}}{E_{0i}} = \frac{\mathcal{Z}_2 - \mathcal{Z}_1}{\mathcal{Z}_1 + \mathcal{Z}_2}
      \end{gathered}$}
-    {1}
+    {[-]}
     {Passage d'un milieu 1 à un milieu 2 \newline
      $\xi_{0i}, E_{0i}$ : amplitude incidente ; $\xi_{0r}, E_{0r}$ : réfléchie ; $\xi_{0t}, E_{0t}$ : transmise}
   \ligne{Facteur de transmission}
@@ -272,17 +272,17 @@ $\langle W_E\rangle = \overline{W_E}$ = densité d'énergie moyenne\par}
       \text{Méca : } T = \frac{\xi_{0t}}{\xi_{0i}} = \frac{2\mathcal{Z}_1}{\mathcal{Z}_1 + \mathcal{Z}_2} \\
       \text{OEM : } T = \frac{E_{0t}}{E_{0i}} = \frac{2\mathcal{Z}_2}{\mathcal{Z}_1 + \mathcal{Z}_2}
      \end{gathered}$}
-    {1}
+    {[-]}
     {$\mathcal{Z}_1, \mathcal{Z}_2$ : impédances des milieux 1 et 2 \newline
      $1 + R = T$ ; $T > 0$ ; \newline $-1 < R < 1$}
   \soustitre{Intensité, puissance}
   \ligne{Facteur de réflexion}
     {$R_e = \left(\dfrac{\mathcal{Z}_1 - \mathcal{Z}_2}{\mathcal{Z}_1 + \mathcal{Z}_2}\right)^2$}
-    {1}
+    {[-]}
     {$R_e + T_e = 1$}
   \ligne{Facteur de transmission}
     {$T_e = \dfrac{4\mathcal{Z}_1\mathcal{Z}_2}{(\mathcal{Z}_1 + \mathcal{Z}_2)^2}$}
-    {1}
+    {[-]}
     {$R_e, T_e > 0$}
 \end{formules}
 
@@ -389,6 +389,32 @@ $\langle W_E\rangle = \overline{W_E}$ = densité d'énergie moyenne\par}
       \node at (1.4,0) {$\times$}; \node[below] at (1.4,-0.05) {O};
      }
      \textcolor{rose}{$\approx 367.6$ Hz}}
+  \soustitre{Doppler relativiste (ondes électromagnétiques)}
+  \lignepleine{$V \approx 0.8\,c$ : vitesse relativiste $\Rightarrow$ le temps est modifié}
+  \ligne{Facteur de Lorentz}
+    {$\gamma = \dfrac{1}{\sqrt{1 - \beta^2}}$}
+    {[-]}
+    {$\beta = \dfrac{V}{c}$}
+  \ligne{Facteur Doppler}
+    {$f_o = \sqrt{\dfrac{1 - \beta}{1 + \beta}}\, f_s$}
+    {Hz}
+    {$f_s$ : fréquence émise par la source ; $f_o$ : fréquence perçue par l'observateur}
+  \ligne{Décalage spectral}
+    {$z = \dfrac{f_s - f_o}{f_o} = \sqrt{\dfrac{1 + \beta}{1 - \beta}} - 1$}
+    {[-]}
+    {$V \ll c \Rightarrow z = \beta = \dfrac{V}{c}$ $\Rightarrow$ effet Doppler ordinaire}
+  \ligne{Observateur s'éloigne de la source}
+    {$f' = f\sqrt{\dfrac{c - V}{c + V}}$}
+    {Hz}
+    {décalé dans le rouge, l'onde s'éloigne}
+  \ligne{Observateur s'approche de la source}
+    {$f' = f\sqrt{\dfrac{c + V}{c - V}}$}
+    {Hz}
+    {décalé dans le bleu, l'onde se rapproche}
+  \ligne{Loi de Hubble}
+    {$H_0 = 70$ km/s/Mpc}
+    {km/s/Mpc}
+    {$H_0$ : constante de Hubble}
 \end{formules}
 
 % ============================================================
