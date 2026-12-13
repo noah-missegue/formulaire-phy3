@@ -173,12 +173,21 @@
     {$\displaystyle\oint_{\Gamma_0}\vec B\cdot d\vec l = \mu\sum_i I_i$ \newline
      Dans le vide, un seul courant : \newline
      $\displaystyle\oint\vec B\cdot d\vec\ell = \mu_0\cdot I$ \newline
+     $\vec B\cdot d\vec l = B\,dl\,\cos\alpha$ \newline
      Equation locale : \newline
      $\vec\nabla\times\vec B = \mu\vec\jmath$}
     {$\frac{\mathrm{V\cdot s}}{\mathrm{m}}$}
-    {\image{ampere}
+    {\par\vspace{1pt}{\centering\begin{tikzpicture}
+       \node[anchor=south west, inner sep=0] (img) at (0,0) {\includegraphics[width=0.95\linewidth]{ampere}};
+       \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+         \coordinate (O) at (0.219,0.365);
+       \end{scope}
+       \draw[red, thick] ([shift={(225:0.16)}]O) arc (225:313:0.16);
+       \node[red, font=\scriptsize\bfseries, inner sep=0.3pt, fill=white, fill opacity=0.8, text opacity=1] at ([shift={(262:0.29)}]O) {$\boldsymbol{\alpha}$};
+     \end{tikzpicture}\par}\vspace{1pt}
      $\Gamma_0$ : contour fermé. \newline
      $d\vec l$ : élément de contour. \newline
+     $\alpha$ : angle entre $\vec B$ et $d\vec l$. \newline
      $I_i$ : lignes de courant passant dans $\Gamma_0$. \newline
      $\bullet$ \textit{La règle du tire-bouchon appliqué au sens de $d\vec l$ définit le sens positif des courants $I_i$.}}
   \lignecouleur{Théorème de Gauss magnétique}
