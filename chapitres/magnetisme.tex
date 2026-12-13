@@ -171,6 +171,8 @@
 \begin{formules}
   \lignecouleur{Théorème d'Ampère}
     {$\displaystyle\oint_{\Gamma_0}\vec B\cdot d\vec l = \mu\sum_i I_i$ \newline
+     Dans le vide, un seul courant : \newline
+     $\displaystyle\oint\vec B\cdot d\vec\ell = \mu_0\cdot I$ \newline
      Equation locale : \newline
      $\vec\nabla\times\vec B = \mu\vec\jmath$}
     {$\frac{\mathrm{V\cdot s}}{\mathrm{m}}$}
@@ -196,9 +198,13 @@
 \subsection{Induction}
 \begin{formules}
   \ligne{Flux du champ magnétique}
-    {$\Phi = \displaystyle\iint_S \vec B\cdot d\vec S$}
+    {Cas général : \newline
+     $\Phi = \displaystyle\iint_S \vec B\cdot d\vec S$ \newline
+     $\vec B$ homogène, surface plane : \newline
+     $\Phi = B\cdot S\cdot\cos\theta$}
     {Wb}
-    {\image[0.6\linewidth]{flux}}
+    {\image[0.6\linewidth]{flux}
+     $\theta$ : angle entre $\vec B$ et $\vec S$ (normale à la surface), soit l'angle complémentaire de l'angle entre $\vec B$ et le plan de la surface}
   \lignecouleur{Loi du flux magnétique}
     {$\Phi_S = \displaystyle\oiint_S \vec B\cdot d\vec S = 0$ \newline
      Equation locale : \newline
