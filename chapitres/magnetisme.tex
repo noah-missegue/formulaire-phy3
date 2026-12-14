@@ -32,12 +32,15 @@
     {T}
     {$\vec B_0$ : champ magnétique dans le vide}
   \ligne{Loi de Biot-Savart}
-    {$d\vec B = \dfrac{\mu}{4\pi}\,\dfrac{I\,d\vec l\times\vec r}{r^3}$}
+    {$d\vec B = \dfrac{\mu}{4\pi}\,\dfrac{I\,d\vec l\times\vec r}{r^3}$ \newline
+     $|d\vec l\times\hat r| = |d\vec l|\cdot|\hat r|\cdot\sin\theta$}
     {T}
     {$I$ : courant électrique parcourant un conducteur linéaire.
      \image{biot-savart}
      $d\vec l$ : élément du conducteur (m). \newline
-     $d\vec B$ : élément de champ magnétique créé par l'élément de courant $I\,d\vec l$ au point P.}
+     $d\vec B$ : élément de champ magnétique créé par l'élément de courant $I\,d\vec l$ au point P. \newline
+     $\hat r = \vec r / r$ : vecteur unitaire de $d\vec l$ vers P ($|\hat r| = 1$) \newline
+     $\theta$ : angle entre $d\vec l$ et $\vec r$}
   \ligne{Densité d'énergie magnétique}
     {$w = \dfrac{1}{2\mu}B^2$}
     {$\frac{\mathrm{J}}{\mathrm{m^3}}$}
@@ -225,6 +228,7 @@
   \ligne{Flux du champ magnétique}
     {Cas général : \newline
      $\Phi = \displaystyle\iint_S \vec B\cdot d\vec S$ \newline
+     où $S$ a pour bord la ligne fermée \newline
      $\vec B$ homogène, surface plane : \newline
      $\Phi = B\cdot S\cdot\cos\theta$}
     {Wb}

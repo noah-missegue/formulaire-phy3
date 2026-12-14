@@ -74,32 +74,14 @@
       \node at (2.0,-0.32) {$x$ fixe};
     \end{scope}
   }
-  \soustitre{Fréquences propres}
-  \ligne{Fermé-fermé}
-    {$f_n = \dfrac{nv}{2L}$}
-    {Hz}
-    {$v$ : vitesse de propagation ; $L$ : longueur de la cavité}
-  \ligne{Fermé-ouvert}
-    {$f_n = \dfrac{(2n-1)v}{4L}$}
-    {Hz}
-    {$n$ : entier positif (1, 2, 3...)}
-  \ligne{Ouvert-ouvert}
-    {$f_n = \dfrac{nv}{2L}$}
-    {Hz}
-    {$n = 1$ : mode fondamental ; \newline $n > 1$ : harmoniques}
-  \ligne{Solution onde sinusoïdale}
-    {$\begin{gathered}
-      \text{Mode $n$ : } \xi_n(x,t) = \\
-      A_n\sin\left(\tfrac{n\pi}{L}x\right)\sin(2\pi f_nt + \varphi_n) \\
-      \text{Générale : } \xi_r(x,t) = \sum\limits_{n=1}^{\infty}\xi_n(x,t)
-     \end{gathered}$}
-    {$[\xi]$}
-    {}
 \end{formules}
 
 % ============================================================
 \subsection{Ondes stationnaires : fréquences propres}
 \begin{formules}
+  \lignepleine{$n$ : numéro du mode ($n = 1,2,3\dots$) ; $n = 1$ : fréquence fondamentale $f_1$ ; $n > 1$ : harmoniques \newline
+     Fermé-fermé et fermé-ouvert : $n$ = nombre de ventres ; ouvert-ouvert : $n$ = nombre de nœuds ($n+1$ ventres) \newline
+     L'oreille humaine entend de 20 Hz à 20\,000 Hz.}
   \ligne{Solution générale (séparation des variables)}
     {$\xi(x,t) = A\sin(kx + \phi)\sin(\omega t + \varphi)$}
     {$[\xi]$}
@@ -123,11 +105,15 @@
       \Rightarrow kL = n\pi \Rightarrow k_n = \tfrac{n\pi}{L}, \\
       f = \tfrac{vk}{2\pi} = \tfrac{v}{2\pi}\tfrac{n\pi}{L} \\
       \boxed{f_n = \frac{nv}{2L}} \\
+      \boxed{L = \frac{n}{2}\lambda_n} \\
+      \boxed{f_n = n\cdot f_1} \\
       \boxed{\xi_n(x) = A\sin\left(\frac{n\pi}{L}x\right)}
      \end{gathered}$}
     {Hz}
     {Corde de guitare, barreau solide, boîte fermée... \newline
      $n = 1,2,3\dots$ ; $0 \le x \le L$ \newline
+     $v$ : vitesse de propagation de l'onde (m/s) ; $L$ : longueur de la cavité \newline
+     $\lambda_n$ : longueur d'onde du mode $n$ ; $f_1$ : fréquence fondamentale \newline
      $v = \lambda f$ et $k = \frac{2\pi}{\lambda}$}
   \ligne{Fermé-ouvert}
     {$\begin{gathered}
@@ -137,11 +123,15 @@
       \Rightarrow k_n = \left(n - \tfrac{1}{2}\right)\tfrac{\pi}{L} \\
       f = \tfrac{vk}{2\pi} = \left(n - \tfrac{1}{2}\right)\tfrac{v}{2L} \\
       \boxed{f_n = \frac{(2n-1)v}{4L}} \\
+      \boxed{L = (2n-1)\cdot\frac{\lambda_n}{4}} \\
+      \boxed{f_n = (2n-1)\cdot f_1} \\
       \boxed{\xi_n(x) = A\sin\left\{\left(n - \frac{1}{2}\right)\frac{\pi}{L}x\right\}}
      \end{gathered}$}
     {Hz}
     {Cavité avec ouverture, verre, bouteille, flûte de pan... \newline
-     $n = 1,2,3\dots$ ; $0 \le x \le L$}
+     $n = 1,2,3\dots$ ; $0 \le x \le L$ \newline
+     \rouge{\textbf{Attention $n$ !} Seulement les harmoniques impaires ($2n-1$) \newline
+     Ex. : 5\textsuperscript{e} harmonique $\rightarrow n = 3$}}
   \ligne{Ouvert-ouvert}
     {$\begin{gathered}
       \xi(0) = \pm A \Rightarrow \sin\phi = \pm1 \Rightarrow \\
@@ -153,7 +143,16 @@
      \end{gathered}$}
     {Hz}
     {Tube ouvert, flûte à bec, barreau solide... \newline
-     Même $f_n$ qu'en fermé-fermé ; \newline $0 \le x \le L$}
+     Même $f_n$, $L = \frac{n}{2}\lambda_n$ et $f_n = n\cdot f_1$ qu'en fermé-fermé ; \newline $0 \le x \le L$}
+  \ligne{Solution onde sinusoïdale}
+    {$\begin{gathered}
+      \text{Mode $n$ : } \xi_n(x,t) = \\
+      A_n\sin\left(\tfrac{n\pi}{L}x\right)\sin(2\pi f_nt + \varphi_n) \\
+      \text{Générale : } \xi_r(x,t) = \sum\limits_{n=1}^{\infty}\xi_n(x,t)
+     \end{gathered}$}
+    {$[\xi]$}
+    {Mode $n$ écrit pour le cas fermé-fermé \newline
+     Générale : superposition de tous les modes}
 \end{formules}
 
 % ============================================================
